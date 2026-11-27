@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Key cached LLM responses by the configured model and call_args, so changing the model or its settings no longer returns the previous model's cached responses."
+}
